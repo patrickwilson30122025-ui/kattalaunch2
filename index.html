@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KATTALAUNCH | Premium Domestic Travel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">KATTA<span>LAUNCH</span></div>
+        <div class="nav-links">
+            <a href="#home">Explore</a>
+            <a href="#destinations">Destinations</a>
+            <button class="cta-nav" id="openBooking">Book Now</button>
+        </div>
+    </nav>
+
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Reserve Your Journey</h2>
+            <p>Fill in your details and our concierge will contact you within 24 hours.</p>
+            <form id="bookingForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <select id="destinationSelect">
+                    <option value="" disabled selected>Select Destination</option>
+                    </select>
+                <div class="form-row">
+                    <input type="date" title="Departure Date" required>
+                    <input type="number" placeholder="Guests" min="1" max="10" required>
+                </div>
+                <button type="submit" class="btn-submit">Confirm Reservation Request</button>
+            </form>
+        </div>
+    </div>
+
+<header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="subtitle">Luxury Awaits in Your Backyard</span>
+        <h1>Redefine American <br>Adventure</h1>
+        <button class="btn-primary" onclick="document.getElementById('destinations').scrollIntoView({behavior: 'smooth'})">View Itineraries</button>
+    </div>
+</header>
+
+    <section id="destinations" class="destinations">
+        <div class="section-header">
+            <h2>The Signature Collection</h2>
+            <p>Hand-picked domestic escapes featuring local secrets.</p>
+        </div>
+        <div class="grid" id="destGrid"></div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">KATTA<span>LAUNCH</span></div>
+                <p>Bespoak domestic travel experiences for the modern explorer. Discover the hidden LAUNCH of the USA.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">National Parks</a></li>
+                    <li><a href="#">Coastal Escapes</a></li>
+                    <li><a href="#">City Guides</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Join the Registry</h4>
+                <p>Receive exclusive travel invites and domestic guides.</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Your Email">
+                    <button>Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KATTALAUNCH Travel Co. | Private & Confidential</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
